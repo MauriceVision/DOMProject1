@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping-Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="dom.js" defer></script>
+</head>
+
+<body>
+    
+<div id="shopping-cart">
+    <h2>My Cart</h2>
+    
+    <div id="cart-items-container"> 
+    
+        <div class="cart-item">
+            <span class="item-name">Luxury Watch</span>
+            <span class="item-price">$250.00</span>
+            
+            <div class="item-controls">
+                <button class="quantity-button" data-action="decrement">-</button>
+                <span class="item-quantity">1</span>
+                <button class="quantity-button" data-action="increment">+</button>
+                
+                <button class="like-button">❤</button>
+                <button class="delete-button">🗑️</button>
+            </div>
+            
+            <div class="item-subtotal">
+                Item Total: <span class="item-subtotal-value">$250.00</span>
+            </div>
+        </div>
+
+        <div class="cart-item">
+            <span class="item-name">Premium Coffee Maker</span>
+            <span class="item-price">$120.00</span>
+            
+            <div class="item-controls">
+                <button class="quantity-button" data-action="decrement">-</button>
+                <span class="item-quantity">2</span>
+                <button class="quantity-button" data-action="increment">+</button>
+                
+                <button class="like-button liked">❤</button>
+                <button class="delete-button">🗑️</button>
+            </div>
+            
+            <div class="item-subtotal">
+                Item Total: <span class="item-subtotal-value">$240.00</span>
+            </div>
+        </div>
+        
+    </div>
+    
+    <div id="cart-summary">
+        <h3>Grand Total:</h3>
+        <span id="cart-total-value">$490.00</span> </div>
+</div>
+    
+</body>
+</html>

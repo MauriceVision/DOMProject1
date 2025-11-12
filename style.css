@@ -1,0 +1,13 @@
+/* Default heart color */
+.like-button {
+    cursor: pointer;
+    color: lightgray; /* Unliked color */
+    border: none;
+    background: none;
+    font-size: 1.5em;
+}
+
+/* Liked state (JS toggles this class) */
+.like-button.liked {
+    color: red; /* Liked color */
+}
